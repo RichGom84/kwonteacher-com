@@ -38,14 +38,27 @@ export const PROGRAMS = [
   },
 ];
 
-export const SATISFACTION = {
-  org: "한국전력공사 나주본사",
-  course: "경영진·임원 생성형 AI 리터러시 교육",
-  date: "2025.10",
-  respondents: 68,
-  items: [
-    { label: "전반 만족도", value: "4.75", suffix: "/5" },
-    { label: "강사 전달력", value: "4.76", suffix: "/5" },
-    { label: "추천 의향 (긍정)", value: "97.1", suffix: "%" },
-  ],
-};
+export const SATISFACTIONS = [
+  {
+    org: "한국보건복지인재원",
+    course: "강의 만족도 · 교과목 19개",
+    date: "2025.09 ~ 2026.11",
+    note: "인재원 강사 페이지 공식 집계",
+    items: [
+      { label: "전체 평균", value: "4.76", suffix: "/5" },
+      { label: "최고 점수", value: "4.94", suffix: "/5" },
+      { label: "4.9점 이상 교과목", value: "5", suffix: "개" },
+    ],
+  },
+  {
+    org: "한국전력공사 나주본사",
+    course: "경영진·임원 생성형 AI 리터러시 교육",
+    date: "2025.10",
+    note: "만족도 조사 응답 68명",
+    items: [
+      { label: "전반 만족도", value: "4.75", suffix: "/5" },
+      { label: "강사 전달력", value: "4.76", suffix: "/5" },
+      { label: "추천 의향 (긍정)", value: "97.1", suffix: "%" },
+    ],
+  },
+];
