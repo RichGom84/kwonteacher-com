@@ -28,14 +28,14 @@ export default function Hero() {
             </h1>
 
             <p className="mt-8 text-xl md:text-2xl lg:text-3xl font-semibold text-text-primary leading-snug">
-              누구나 따라 할 수 있는
+              AI를 &lsquo;아는 조직&rsquo;에서
               <br />
-              <span className="text-gradient-mint">실습 중심의 생성형 AI 교육</span>
+              <span className="text-gradient-mint">&lsquo;일하는 조직&rsquo;으로</span>
             </p>
 
             <p className="mt-5 text-sm md:text-base text-text-secondary leading-relaxed max-w-2xl">
-              생성형 AI · AI 리터러시 · GEO 마케팅 · 업무 자동화 · AI 콘텐츠 제작
-              <br className="hidden md:block" />
+              누구나 따라 할 수 있는 실습 중심의 생성형 AI 교육 — AI 에이전트 · 클로드 스킬 · GEO · 업무 자동화
+              <br />
               기업 · 공공기관 · 대학을 위한 실전형 AI 교육 전문가
             </p>
 

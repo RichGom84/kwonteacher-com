@@ -99,3 +99,8 @@
     background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(168, 255, 96, 0.12), transparent 70%);
   }
 }
+
+@keyframes focus-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}

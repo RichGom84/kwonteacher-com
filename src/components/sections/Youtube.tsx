@@ -77,7 +77,13 @@ export default function Youtube() {
                 className="group rounded-2xl border border-border bg-surface overflow-hidden hover:border-primary transition-all"
               >
                 <div className="aspect-video bg-gradient-to-br from-black via-surface-elevated to-primary/10 relative flex items-center justify-center">
-                  <div className="absolute inset-0 grid-bg opacity-30" />
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`}
+                    alt=""
+                    loading="lazy"
+                    className="absolute inset-0 h-full w-full object-cover opacity-70 group-hover:opacity-90 transition-opacity"
+                  />
                   <div className="relative inline-flex h-14 w-14 items-center justify-center rounded-full bg-black/60 backdrop-blur border border-primary/40 group-hover:bg-primary group-hover:border-primary transition-colors">
                     <svg
                       width="20"

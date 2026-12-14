@@ -81,8 +81,10 @@ export function buildPersonSchema() {
       "Claude",
       "Gemini",
       "Copilot",
-      "NotebookLM",
-      "n8n",
+      "Gemini Notebook",
+      "AI 에이전트",
+      "클로드 스킬",
+      "바이브코딩",
     ],
     alumniOf: {
       "@type": "EducationalOrganization",
@@ -91,10 +93,9 @@ export function buildPersonSchema() {
     worksFor: { "@id": `${SITE.url}#organization` },
     affiliation: affiliations,
     award: [
-      "대한민국 AI 영상제 최우수상",
-      "생성형 AI 교육지도 강사 경진대회 최우수상",
-      "생성형 AI 교육지도사 자격증",
-      "서울대학교 AI 교육과정 1기 수료",
+      "2025 생성형 AI 강사 대상 (공공기관 강의 부문)",
+      "제20회 생성형 AI 교육지도 강사 경진대회 최우수상",
+      "2025 대한민국 AI 영상제 최우수상",
     ],
     author: books,
   };

@@ -2,7 +2,7 @@ export const EXPERTISE = [
   {
     no: "01",
     title: "생성형 AI 실무 활용",
-    desc: "ChatGPT, Gemini, Copilot, NotebookLM, Genspark 등 실무에서 바로 쓸 수 있는 AI 도구 활용 교육.",
+    desc: "ChatGPT, Claude, Gemini, Copilot, Gemini Notebook, Readray 등 실무에서 바로 쓸 수 있는 AI 도구 활용 교육.",
   },
   {
     no: "02",
@@ -17,7 +17,7 @@ export const EXPERTISE = [
   {
     no: "04",
     title: "업무 자동화",
-    desc: "n8n, MAKE 등 자동화 도구와 AI를 연결해 반복 업무를 단축.",
+    desc: "클로드 스킬·코워크, AI 에이전트, n8n 등으로 반복 업무를 자동화하고 단축.",
   },
   {
     no: "05",
@@ -36,7 +36,10 @@ export const TOPIC_TAGS = [
   "ChatGPT / Claude 활용",
   "Google Gemini 완전정복",
   "MS Copilot 기업 활용",
-  "NotebookLM 활용",
+  "Gemini Notebook 활용",
+  "클로드 스킬 만들기",
+  "AI 에이전트 실무",
+  "바이브코딩",
   "AI 리터러시 입문",
   "GEO 전략 실무",
   "AI 기반 업무 효율화",
