@@ -8,7 +8,7 @@ export default function Youtube() {
         <SectionTitle
           eyebrow="YouTube"
           title={YOUTUBE.headline}
-          subtitle={`${YOUTUBE.channelName} · ${YOUTUBE.handle} — 영상 ${YOUTUBE.videoCount}개, 구독자 ${YOUTUBE.subscribers}`}
+          subtitle={`${YOUTUBE.channelName} · ${YOUTUBE.handle} — 영상 ${YOUTUBE.videoCount} · 구독자 ${YOUTUBE.subscribers}`}
         />
 
         <div className="grid lg:grid-cols-[1fr_2fr] gap-6 md:gap-8 items-start">
