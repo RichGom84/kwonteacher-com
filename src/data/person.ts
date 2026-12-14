@@ -13,7 +13,7 @@ export const HERO_STATS = [
   { label: "출간 저서", value: "7", suffix: "권" },
   { label: "유튜브 영상", value: "110", suffix: "+" },
   { label: "누적 출강", value: "100", suffix: "+" },
-  { label: "수상·자격", value: "6", suffix: "건" },
+  { label: "수상·자격", value: "7", suffix: "건" },
 ];
 
 export const POSITIONS = [
@@ -65,6 +65,10 @@ export const POSITIONS = [
 ];
 
 export const AWARDS = [
+  {
+    title: "2026 대한민국 AI교육대상 우수상",
+    desc: "강사부문 · AI교육투데이·디지털융합교육원 (2026.11)",
+  },
   {
     title: "2025 생성형 AI 강사 대상",
     desc: "공공기관 강의 부문 · 디지털융합교육원 (2025.12)",

@@ -13,6 +13,9 @@ const LECTURE_TYPES = [
   "기타",
 ];
 
+const HEADCOUNTS = ["10명 이하", "11~30명", "31~60명", "61명 이상", "미정"];
+const MODES = ["대면", "온라인(Zoom)", "대면+온라인 동시", "미정"];
+
 const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? "";
 const FALLBACK_EMAIL = "hukyoung84@naver.com";
 
@@ -153,6 +156,57 @@ export default function ContactForm() {
             </option>
           ))}
         </select>
+      </div>
+
+      <div className="grid sm:grid-cols-3 gap-4">
+        <div>
+          <label htmlFor="cf-head" className="block text-xs font-semibold text-text-secondary mb-2">
+            예상 인원
+          </label>
+          <select
+            id="cf-head"
+            name="headcount"
+            disabled={submitting}
+            defaultValue=""
+            className="w-full h-11 px-4 rounded-lg bg-background border border-border text-sm text-text-primary focus:outline-none focus:border-primary disabled:opacity-50"
+          >
+            <option value="">선택</option>
+            {HEADCOUNTS.map((t) => (
+              <option key={t} value={t}>{t}</option>
+            ))}
+          </select>
+        </div>
+        <div>
+          <label htmlFor="cf-mode" className="block text-xs font-semibold text-text-secondary mb-2">
+            교육 방식
+          </label>
+          <select
+            id="cf-mode"
+            name="mode"
+            disabled={submitting}
+            defaultValue=""
+            className="w-full h-11 px-4 rounded-lg bg-background border border-border text-sm text-text-primary focus:outline-none focus:border-primary disabled:opacity-50"
+          >
+            <option value="">선택</option>
+            {MODES.map((t) => (
+              <option key={t} value={t}>{t}</option>
+            ))}
+          </select>
+        </div>
+        <div>
+          <label htmlFor="cf-date" className="block text-xs font-semibold text-text-secondary mb-2">
+            희망 일정
+          </label>
+          <input
+            id="cf-date"
+            name="preferredDate"
+            type="text"
+            maxLength={60}
+            placeholder="예) 3월 둘째 주 오후"
+            disabled={submitting}
+            className="w-full h-11 px-4 rounded-lg bg-background border border-border text-sm text-text-primary placeholder:text-text-muted focus:outline-none focus:border-primary disabled:opacity-50"
+          />
+        </div>
       </div>
 
       <div>

@@ -34,7 +34,7 @@ export default function Books() {
           subtitle="현장에서 검증된 콘텐츠를 책으로 정리해 누적 7권을 출간했습니다."
         />
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+        <div className="-mx-6 md:-mx-8 px-6 md:px-8 flex gap-4 md:gap-5 overflow-x-auto snap-x snap-mandatory pb-4 [scrollbar-width:thin]">
           {BOOKS.map((b) => {
             const hasCover = coverExists(b);
             return (
@@ -43,7 +43,7 @@ export default function Books() {
                 href={b.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group rounded-2xl border border-border bg-surface p-6 hover:border-primary hover:bg-surface-elevated transition-all flex flex-col"
+                className="group shrink-0 w-[72%] sm:w-[300px] snap-start rounded-2xl border border-border bg-surface p-6 hover:border-primary hover:bg-surface-elevated transition-all flex flex-col"
               >
                 <div className="aspect-[3/4] rounded-lg border border-border mb-5 relative overflow-hidden flex items-center justify-center bg-gradient-to-br from-black via-surface-elevated to-primary/10">
                   {hasCover && b.cover ? (
@@ -109,6 +109,7 @@ export default function Books() {
             );
           })}
         </div>
+        <p className="mt-4 text-xs text-text-muted">옆으로 넘겨서 7권을 모두 볼 수 있어요 →</p>
       </div>
     </section>
   );

@@ -11,6 +11,8 @@ import Contact from "@/components/sections/Contact";
 import Focus2027 from "@/components/sections/Focus2027";
 import Programs from "@/components/sections/Programs";
 import Review2026 from "@/components/sections/Review2026";
+import News from "@/components/sections/News";
+import Faq from "@/components/sections/Faq";
 
 export default function Home() {
   return (
@@ -24,9 +26,11 @@ export default function Home() {
         <Programs />
         <References />
         <Review2026 />
+        <News />
         <Books />
         <Youtube />
         <Channels />
+        <Faq />
         <Contact />
       </main>
       <Footer />

@@ -113,6 +113,35 @@ export default function References() {
         <p className="mt-10 text-xs text-text-muted text-center">
           마우스를 올리면 흐름이 멈춥니다
         </p>
+
+        <div className="mt-16 md:mt-20">
+          <div className="flex items-center gap-3 mb-6">
+            <h3 className="text-lg md:text-xl font-bold text-text-primary">주요 출강 기관</h3>
+            <div className="flex-1 h-px bg-border" />
+          </div>
+          <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 md:gap-4">
+            {Array.from(
+              new Map(
+                REFERENCES.flatMap((c) => c.items)
+                  .filter((it) => it.logo)
+                  .map((it) => [it.logo as string, it]),
+              ).values(),
+            ).map((it) => (
+              <li
+                key={it.logo}
+                className="flex items-center justify-center h-20 md:h-24 rounded-xl bg-white px-4 border border-border hover:shadow-[0_0_0_3px_rgba(168,255,96,0.35)] transition-shadow"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={`/logos/${it.logo}`}
+                  alt={it.name}
+                  loading="lazy"
+                  className="max-h-11 md:max-h-14 w-auto max-w-full object-contain"
+                />
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

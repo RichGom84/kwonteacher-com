@@ -77,7 +77,7 @@ export default function About() {
                   className="rounded-xl bg-surface border border-border p-5 hover:border-primary/50 transition-colors"
                 >
                   <div className="text-xs text-text-muted font-mono mb-2">
-                    0{i + 1}
+                    {String(i + 1).padStart(2, "0")}
                   </div>
                   <div className="text-sm font-bold text-text-primary leading-snug">
                     {a.title}

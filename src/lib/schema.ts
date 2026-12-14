@@ -93,6 +93,7 @@ export function buildPersonSchema() {
     worksFor: { "@id": `${SITE.url}#organization` },
     affiliation: affiliations,
     award: [
+      "2026 대한민국 AI교육대상 강사부문 우수상",
       "2025 생성형 AI 강사 대상 (공공기관 강의 부문)",
       "제20회 생성형 AI 교육지도 강사 경진대회 최우수상",
       "2025 대한민국 AI 영상제 최우수상",

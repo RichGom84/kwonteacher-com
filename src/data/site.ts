@@ -26,11 +26,11 @@ export const SITE = {
 
 export const NAV_ITEMS = [
   { label: "소개", href: "#about" },
-  { label: "전문 분야", href: "#expertise" },
   { label: "강의 과정", href: "#programs" },
   { label: "출강 이력", href: "#references" },
+  { label: "현장 소식", href: "#news" },
   { label: "저서", href: "#books" },
   { label: "유튜브", href: "#youtube" },
-  { label: "채널", href: "#channels" },
+  { label: "FAQ", href: "#faq" },
   { label: "강의 문의", href: "#contact" },
 ];
