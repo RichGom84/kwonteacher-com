@@ -168,7 +168,7 @@ export default function ContactForm() {
           rows={5}
           maxLength={2000}
           placeholder={`예) 사내 임직원 대상 ChatGPT 실무 활용 4시간 특강 가능한지 문의드립니다.
-- 일정: 2026년 7월 둘째 주
+- 일정: 2027년 3월 둘째 주
 - 인원: 약 50명
 - 장소: 서울 본사`}
           disabled={submitting}

@@ -2,7 +2,8 @@ import Image from "next/image";
 import { SITE } from "@/data/site";
 
 export default function Footer() {
-  const year = new Date().getFullYear();
+  // 2027년부터 표기, 이후 해가 바뀌면 자동으로 올라감
+  const year = Math.max(new Date().getFullYear(), 2027);
   return (
     <footer className="border-t border-border bg-surface">
       <div className="mx-auto max-w-[1280px] px-6 md:px-8 py-12 md:py-16">
