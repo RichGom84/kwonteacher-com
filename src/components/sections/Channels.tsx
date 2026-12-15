@@ -56,7 +56,7 @@ export default function Channels() {
           <h3 className="text-sm font-semibold text-primary tracking-[0.2em] uppercase mb-5">
             소속 기관 채널
           </h3>
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {AFFILIATE_CHANNELS.map((c) => (
               <a
                 key={c.label}
