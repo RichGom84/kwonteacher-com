@@ -48,6 +48,11 @@ export const AFFILIATE_CHANNELS = [
     role: "사무총장",
     url: "https://kol.ai.kr/executives",
   },
+  {
+    label: "한국AI거버넌스교육원",
+    role: "이사",
+    url: "https://aigov.ai.kr/30",
+  },
 ];
 
 export const YOUTUBE = {
