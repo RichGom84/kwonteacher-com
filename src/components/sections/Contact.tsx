@@ -9,7 +9,7 @@ export default function Contact() {
         <SectionTitle
           eyebrow="Contact"
           title="강의 문의는 언제든 환영합니다"
-          subtitle="기업 사내 교육, 공공기관 특강, 대학 강연, 워크숍, 컨설팅까지. 일정·인원·주제만 알려주시면 맞춤 제안서를 드립니다."
+          subtitle="기업 사내 교육, 공공기관 특강, 대학 강연, 워크숍, 컨설팅까지. 일정과 인원, 주제만 알려주시면 맞춤 제안서를 드립니다."
         />
 
         <div className="grid lg:grid-cols-[1fr_1.4fr] gap-6 md:gap-8 items-start">

@@ -25,7 +25,7 @@ export const POSITIONS = [
   {
     role: "지도교수",
     org: "디지털융합교육원",
-    desc: "지도교수·선임연구원 · AI 실무 교육 설계 및 강의",
+    desc: "지도교수와 선임연구원으로 AI 실무 교육 설계 및 강의",
   },
   {
     role: "전임교수",
@@ -35,7 +35,7 @@ export const POSITIONS = [
   {
     role: "이사",
     org: "한국AI거버넌스교육원",
-    desc: "AI 거버넌스·윤리 교육",
+    desc: "AI 거버넌스와 윤리 교육",
   },
   {
     role: "사무총장",
@@ -67,7 +67,7 @@ export const POSITIONS = [
 export const AWARDS = [
   {
     title: "2026 대한민국 AI교육대상 우수상",
-    desc: "강사부문 · AI교육투데이·디지털융합교육원 (2026.11)",
+    desc: "강사부문 · AI교육투데이, 디지털융합교육원 (2026.11)",
   },
   {
     title: "2025 생성형 AI 강사 대상",
@@ -96,7 +96,7 @@ export const AWARDS = [
 ];
 
 export const EDUCATION_NOTE =
-  "서울대학교 인문정보연구소 AI 교육 과정 1기 수료 (2025.06) · Coursera 생성형 AI 과정 5개 수료 (2026.03)";
+  "서울대학교 인문정보연구소 AI 교육 과정 1기 수료 (2025.06), Coursera 생성형 AI 과정 5개 수료 (2026.03)";
 
 export const STRENGTHS = [
   {
@@ -105,14 +105,14 @@ export const STRENGTHS = [
   },
   {
     title: "최신 트렌드 반영",
-    desc: "매주 갱신되는 AI 도구·정책을 강의에 즉시 반영",
+    desc: "매주 갱신되는 AI 도구와 정책을 강의에 즉시 반영",
   },
   {
     title: "맞춤형 수업 설계",
-    desc: "수강자 직군·역할에 맞춰 실무 사례 기반으로 구성",
+    desc: "수강자 직군과 역할에 맞춰 실무 사례 기반으로 구성",
   },
   {
     title: "실무 적용도 극대화",
-    desc: "강의 직후 업무에 바로 쓸 수 있는 프롬프트·워크플로 제공",
+    desc: "강의 직후 업무에 바로 쓸 수 있는 프롬프트와 워크플로 제공",
   },
 ];

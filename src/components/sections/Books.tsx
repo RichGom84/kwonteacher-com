@@ -30,7 +30,7 @@ export default function Books() {
       <div className="mx-auto max-w-[1280px] px-6 md:px-8">
         <SectionTitle
           eyebrow="Publications"
-          title="저서 7권 — AI 리터러시부터 클로드 업무 자동화까지"
+          title="AI 리터러시부터 클로드 업무 자동화까지, 저서 7권"
           subtitle="현장에서 검증된 콘텐츠를 책으로 정리해 누적 7권을 출간했습니다."
         />
 
@@ -109,7 +109,7 @@ export default function Books() {
             );
           })}
         </div>
-        <p className="mt-4 text-xs text-text-muted">옆으로 넘겨서 7권을 모두 볼 수 있어요 →</p>
+        <p className="mt-4 text-xs text-text-muted">옆으로 넘기면 7권을 모두 볼 수 있어요.</p>
       </div>
     </section>
   );

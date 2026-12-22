@@ -33,7 +33,7 @@ export default function References() {
         <SectionTitle
           eyebrow="References"
           title="검증된 출강 이력"
-          subtitle={`삼성·LG·현대 등 대기업부터 한국전력공사·질병관리청까지, 누적 ${total}곳 이상의 기관·기업·대학에서 강의했습니다.`}
+          subtitle={`삼성, LG, 현대 같은 대기업부터 한국전력공사와 질병관리청까지, 누적 ${total}곳 이상의 기관과 기업, 대학에서 강의했습니다.`}
         />
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4 mb-12 md:mb-16">

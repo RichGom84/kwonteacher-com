@@ -8,7 +8,7 @@ export default function Programs() {
         <SectionTitle
           eyebrow="Programs"
           title="필요한 만큼 고르는 강의 과정"
-          subtitle="2시간 특강부터 다회차 맞춤 과정까지. 기관의 일정·인원·업무에 맞춰 내용을 다시 설계합니다."
+          subtitle="2시간 특강부터 다회차 맞춤 과정까지. 기관의 일정과 인원, 업무에 맞춰 내용을 다시 설계합니다."
         />
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">

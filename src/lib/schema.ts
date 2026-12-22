@@ -1,3 +1,4 @@
+import { PROGRAMS, FAQ } from "@/data/programs";
 import { SITE } from "@/data/site";
 import { BOOKS } from "@/data/books";
 import { POSITIONS } from "@/data/person";
@@ -64,7 +65,7 @@ export function buildPersonSchema() {
     alternateName: SITE.author.alternateName,
     jobTitle: SITE.author.role,
     description:
-      "휴먼AI연구소 대표. 생성형 AI · AI 리터러시 · GEO 마케팅 · 업무 자동화 분야 강사. 기업·공공기관·대학에 누적 100회 이상 출강.",
+      "휴먼AI연구소 대표. 생성형 AI와 AI 리터러시, GEO 마케팅, 업무 자동화를 가르치는 강사로, 기업과 공공기관, 대학에 누적 100회 이상 출강했습니다.",
     url: SITE.url,
     image: `${SITE.url}/profile.png`,
     email: `mailto:${SITE.contact.email}`,
@@ -128,6 +129,38 @@ export function buildBreadcrumbSchema() {
   };
 }
 
+const WORKLOAD: Record<string, string> = { "2시간": "PT2H", "4시간": "PT4H", "1일 (6~8시간)": "PT8H" };
+
+export function buildFaqSchema() {
+  return {
+    "@type": "FAQPage",
+    "@id": `${SITE.url}#faq`,
+    mainEntity: FAQ.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+}
+
+export function buildCourseSchemas() {
+  return PROGRAMS.map((p) => ({
+    "@type": "Course",
+    "@id": `${SITE.url}#course-${p.no}`,
+    name: `${p.title} (${p.duration})`,
+    description: `대상: ${p.target}. 주요 내용: ${p.topics.join(", ")}.`,
+    inLanguage: "ko",
+    url: `${SITE.url}/#programs`,
+    provider: { "@id": `${SITE.url}#person` },
+    hasCourseInstance: {
+      "@type": "CourseInstance",
+      courseMode: ["onsite", "online"],
+      instructor: { "@id": `${SITE.url}#person` },
+      ...(WORKLOAD[p.duration] ? { courseWorkload: WORKLOAD[p.duration] } : {}),
+    },
+  }));
+}
+
 export function buildGraphSchema() {
   return {
     "@context": "https://schema.org",
@@ -136,6 +169,8 @@ export function buildGraphSchema() {
       buildWebsiteSchema(),
       buildPersonSchema(),
       buildBreadcrumbSchema(),
+      buildFaqSchema(),
+      ...buildCourseSchemas(),
     ],
   };
 }

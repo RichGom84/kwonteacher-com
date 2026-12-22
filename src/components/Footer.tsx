@@ -23,7 +23,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm text-text-secondary leading-relaxed">
-              생성형 AI 교육 전문가. 기업·공공기관·대학 출강 누적 100회 이상.
+              생성형 AI 교육 전문가. 기업과 공공기관, 대학에 누적 100회 이상 출강했습니다.
             </p>
           </div>
 

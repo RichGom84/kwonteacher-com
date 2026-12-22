@@ -34,9 +34,9 @@ export default function Hero() {
             </p>
 
             <p className="mt-5 text-sm md:text-base text-text-secondary leading-relaxed max-w-2xl">
-              누구나 따라 할 수 있는 실습 중심의 생성형 AI 교육 — AI 에이전트 · 클로드 스킬 · GEO · 업무 자동화
+              누구나 따라 할 수 있는 실습으로 AI 에이전트와 클로드 스킬, GEO, 업무 자동화를 가르칩니다.
               <br />
-              기업 · 공공기관 · 대학을 위한 실전형 AI 교육 전문가
+              기업과 공공기관, 대학을 위한 실전형 AI 교육 전문가
             </p>
 
             <div className="mt-7 flex flex-wrap gap-2">

@@ -25,13 +25,13 @@ export default function About() {
             </p>
             <p>
               휴먼AI연구소 대표, 디지털융합교육원 지도교수, 미래융합AI교육원 전임교수,
-              한국AI리터러시강사협회 사무총장 등 다양한 기관에서 활동하며 기업·공공기관·대학에 누적
+              한국AI리터러시강사협회 사무총장 등 다양한 기관에서 활동하며 기업과 공공기관, 대학에서 누적
               <span className="text-primary font-semibold"> 100회 이상</span>{" "}
               출강했습니다. 강의 후 &ldquo;실제 업무가 달라졌다&rdquo;는 후기를 가장 큰 보상으로
               여깁니다.
             </p>
             <p>
-              ChatGPT, Claude(스킬·코워크), Gemini, Copilot, Gemini Notebook, Readray 등
+              ChatGPT, Claude의 스킬과 코워크, Gemini, Copilot, Gemini Notebook, Readray 등
               실무에서 검증된 도구만 가르치며, 강의는 항상{" "}
               <span className="text-text-primary font-semibold">실습 60% 이상</span>
               으로 설계합니다.

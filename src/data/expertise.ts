@@ -17,12 +17,12 @@ export const EXPERTISE = [
   {
     no: "04",
     title: "업무 자동화",
-    desc: "클로드 스킬·코워크, AI 에이전트, n8n 등으로 반복 업무를 자동화하고 단축.",
+    desc: "클로드 스킬과 코워크, AI 에이전트, n8n 등으로 반복 업무를 자동화하고 단축.",
   },
   {
     no: "05",
     title: "AI 콘텐츠·영상 제작",
-    desc: "Suno AI, Midjourney, Runway, Sora, Kling AI 등을 활용한 AI 기반 영상·콘텐츠 제작.",
+    desc: "Suno AI, Midjourney, Runway, Sora, Kling AI 등을 활용한 AI 기반 영상과 콘텐츠 제작.",
   },
   {
     no: "06",

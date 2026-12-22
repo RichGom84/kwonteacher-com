@@ -20,13 +20,13 @@ export const CHANNELS = [
   {
     label: "네이버 블로그",
     handle: "blog.naver.com/levelupai",
-    desc: "강의 후기·일정·교육 자료 모음",
+    desc: "강의 후기와 일정, 교육 자료 모음",
     url: "https://blog.naver.com/levelupai",
   },
   {
     label: "인스타그램",
     handle: "@codeyong84",
-    desc: "강의 현장·AI 콘텐츠 단신",
+    desc: "강의 현장과 AI 콘텐츠 단신",
     url: "https://www.instagram.com/codeyong84/",
   },
   {
@@ -79,7 +79,7 @@ export const YOUTUBE = {
       url: "https://www.youtube.com/shorts/4IfP0fkFFP0",
     },
     {
-      title: "GEO 완벽 가이드 — SEO 1위인데 매출이 없는 이유",
+      title: "SEO 1위인데 매출이 없는 이유, GEO 완벽 가이드",
       id: "IcJOqlq0cUY",
       url: "https://www.youtube.com/watch?v=IcJOqlq0cUY",
     },
