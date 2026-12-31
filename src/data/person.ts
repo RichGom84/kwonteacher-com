@@ -13,7 +13,7 @@ export const HERO_STATS = [
   { label: "출간 저서", value: "7", suffix: "권" },
   { label: "유튜브 영상", value: "110", suffix: "+" },
   { label: "누적 출강", value: "100", suffix: "+" },
-  { label: "수상·자격", value: "7", suffix: "건" },
+  { label: "수상·자격", value: "8", suffix: "건" },
 ];
 
 export const POSITIONS = [
@@ -80,6 +80,10 @@ export const AWARDS = [
   {
     title: "대한민국 AI 영상제 최우수상",
     desc: "한국AI영상제작협회 (2025.06)",
+  },
+  {
+    title: "NCS확인강사 (인공지능)",
+    desc: "한국기술교육대학교 능력개발교육원 승인 (2026.12)",
   },
   {
     title: "생성형AI교육지도사",
